@@ -1,0 +1,2 @@
+# autoclick_stitch
+autoclick
